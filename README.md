@@ -9,5 +9,5 @@
 - https://github.com/jesusfriasmar/kismet-wifi-monitor
 
 ## 📫 Cómo contactarme
-- LinkedIn: [linkedin.com/in/jesusfriasmar](https://linkedin.com/in/jesusfriasmar)  
+- LinkedIn: (https://www.linkedin.com/in/jesus-frias-mariscal-7835a93a1/edit/forms/contact-info/new/)
 - Email: jesus.frias.mx@outlook.com 
