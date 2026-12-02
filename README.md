@@ -5,9 +5,9 @@
 ⚡ Certificaciones: Microsoft SC-900, AWS AI Practitioner, Fortinet NSE 1-3  
 📚 Actualmente aprendiendo sobre **SOC fundamentals y herramientas como Wireshark y Splunk**  
 
-## 🚀 Proyectos destacados
+##  Proyectos destacados
 - https://github.com/jesusfriasmar/kismet-wifi-monitor
 
-## 📫 Cómo contactarme
+##  Cómo contactarme
 - LinkedIn: (https://www.linkedin.com/in/jesus-frias-mariscal-7835a93a1/edit/forms/contact-info/new/)
 - Email: jesus.frias.mx@outlook.com 
