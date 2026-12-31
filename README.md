@@ -6,7 +6,7 @@
 
 ##  Proyectos destacados
 - https://github.com/jesusfriasmar/kismet-wifi-monitor
-  https://github.com/jesusfriasmar/Laboratorio-de-gestion-de-vulnerabilidades
+- https://github.com/jesusfriasmar/Laboratorio-de-gestion-de-vulnerabilidades
 
 ##  Cómo contactarme
 - LinkedIn: (https://www.linkedin.com/in/jesus-frias-mariscal-7835a93a1/edit/forms/contact-info/new/)
